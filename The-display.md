@@ -8,7 +8,8 @@ I also tried to run tic-tac-toe but there I only see:
 
 <img width="454" height="204" alt="image" src="https://github.com/user-attachments/assets/5cb656a6-166c-49d2-8606-0d33ae5e046d" />
 
-Not very convincing!
+**Not very convincing!**
+
 Fortunately I found a hardware test program [_s3_mini_pro_test.py](https://github.com/wemos/micropython/blob/master/ports/esp32/boards/LOLIN_S3_MINI_PRO/modules/_s3_mini_pro_test.py), which is also part of the MicroPython image and when running this, I saw that the display hardware was actually working.
 
 <img width="629" height="282" alt="image" src="https://github.com/user-attachments/assets/62e41f57-fafd-49a0-a3ee-e0ff327d33ec" />
