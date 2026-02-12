@@ -6,6 +6,18 @@ These wiki pages describe the MicroPython interpreter installed on the WeMos esp
 To start off, WeMos provides a documentation page at [www.wemos.cc/en/latest/s3/s3_mini_pro.html](https://www.wemos.cc/en/latest/s3/s3_mini_pro.html)
 
 When you receive the WeMos esp32s3 mini pro board, you will find a Micropython interpreter already installed on the esp32 flash. To start playing on the board, all you need is a USB type C cable and a PC with a serial terminal emulator like minicom, or better, thonny installed on it.
+
+You can find thonny for Linux (which I prefer) or Windows. After installing it, click the __tools menu__ and select __options__. Now you can select the MicroPython interpreter and the serial port to be used for communication with the PC. Have a look at the view menu. I have selected: 
+* Assistant
+* Files
+* Object Inspector
+* Shell 
+* and sometimes Plotter
+
+You are ready to go!
+
+<img width="631" height="640" alt="image" src="https://github.com/user-attachments/assets/5c8af14d-e7af-4c49-a354-c55e7f3524e9" />
+
 Running thonny with the esp32s3 mini pro connected to your PC, this is what you will see:
 <img width="1199" height="758" alt="image" src="https://github.com/user-attachments/assets/e0b4ad26-c73d-4ef7-99ea-4f161963a462" />
 The MicroPython version is 1.24, which at the time of writing these Wiki pages, is ~2 years old. The current github version is 1.28.
