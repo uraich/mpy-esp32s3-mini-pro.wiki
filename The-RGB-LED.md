@@ -45,6 +45,17 @@ ws2812_blink_timer.py is another LED blink program. Instead of waiting a fixed a
 ## Clear the LED
 Should the LED stay on for some reason, clear_ws2812.py will switch it off.
 
+## Showing the basic colors
+ws2812_basic_colors.py shows the basic colors:
+* black (all color components are zero and the LED is switched off)
+* red
+* green
+* blue
+* yellow (red and green)
+* magenta (red and blue)
+* cyan (green and blue)
+* white (all color components have the same non-zero intensity)
+
 ## Changing the light intensity
 The ws2812_intens.py works in a similar way as the blink program. Only here we change the light intensity instead of switching the LED to full intensity and switching it off again.
 
