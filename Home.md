@@ -3,7 +3,7 @@
 ## Introduction
 These wiki pages describe the MicroPython interpreter installed on the WeMos esp32s3 mini pro. After that, you will find pages explaining each of the programs used to exercise the different peripherals installed on the board.
 
-To start off, WeMos provides a documentation page at [www.wemos.cc/en/latest/s3/s3_mini_pro.html](https://www.wemos.cc/en/latest/s3/s3_mini_pro.html)
+To start off, WeMos provides a documentation page at [www.wemos.cc/en/latest/s3/s3_mini_pro.html](https://www.wemos.cc/en/latest/s3/s3_mini_pro.html). It is particularly useful that WeMos provides the [circuit diagrams](https://www.wemos.cc/en/latest/_static/files/sch_s3_mini_pro_v1.0.0.pdf) for the board. 
 
 When you receive the WeMos esp32s3 mini pro board, you will find a Micropython interpreter already installed on the esp32 flash. To start playing on the board, all you need is a USB type C cable and a PC with a serial terminal emulator like minicom, or better, thonny installed on it.
 
