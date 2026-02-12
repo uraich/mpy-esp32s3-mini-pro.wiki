@@ -1,0 +1,1 @@
+The esp32s3 mini pro board features a
