@@ -7,12 +7,13 @@ USER_SWITCH_47    = const(47)
 USER_SWITCH_48    = const(48)
 ```
 ## Reading the switches
-The simplest way to read the switches is to define the corresponding GPIO pins as input with a pull-up resistor and the read switch state in polling mode (e.g. read them every 100 ms). The button states are printed. This is how pb_state.py works.
-A little more evolved is pb_state_change.py which reads the initial button states and keeps them. Again the switches are read in polling mode, every 100ms. However, in this program only a state change is reported (the new button states are different from the previous one).
+The simplest way to read the switches is to define the corresponding GPIO pins as input with a pull-up resistor and the read switch state in polling mode (e.g. read them every 100 ms). The button states are printed. This is how `pb_state.py` works.
+A little more evolved is `pb_state_change.py` which reads the initial button states and keeps them. Again the switches are read in polling mode, every 100ms. However, in this program only a state change is reported (the new button states are different from the previous one).
 
-<img width="1600" height="1600" alt="image" src="https://github.com/user-attachments/assets/bd224377-5617-4eef-9ed4-717750be3858" />
+<img width="264" height="315" alt="image" src="https://github.com/user-attachments/assets/0388da0f-10bd-4cff-97c1-f8551ff28c2a" />
+
 
 ## Combining switch reading and LED
-In switchesAndLED.py, switch reading and LED control are combined. In this program we use the [signal class](https://docs.micropython.org/en/latest/library/machine.Signal.html) which allows to define if the signal read from the switches is active low or high. When using the Pin class, a zero value is returned when the switch is closed and a one, when the switch is open. With _Signal_ we can tell that system that our switches produce active low signals and we get a one when the switch is closed (which seems more logical).
+In `switchesAndLED.py`, switch reading and LED control are combined. In this program we use the [signal class](https://docs.micropython.org/en/latest/library/machine.Signal.html) which allows to define if the signal read from the switches is active low or high. When using the Pin class, a zero value is returned when the switch is closed and a one, when the switch is open. With _Signal_ we can tell that system that our switches produce active low signals and we get a one when the switch is closed (which seems more logical).
 Pushing a button with this program, the corresponding color component is activated on the rgb LED. Left button: red, middle button: green, right button blue. Pressing several buttons is also allowed and produces mixed colors: yellow, magenta and cyan, or white if all buttons are pressed simultaneously.
-switchesAndLED.py is therefore a combination of pb_state_change.py and ws2812_basic_colors.py.
+`switchesAndLED.py` is therefore a combination of `pb_state_change.py` and `ws2812_basic_colors.py`.
