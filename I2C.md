@@ -4,6 +4,7 @@ Quite a number of sensors use the [I2C protocol](https://www.ti.com/lit/an/sbaa5
 * GND
 * SCL: a clock signal
 * and SDA: the data signal
+
 One the esp32s3 mini pro board we have a single I2C device: the qmi8658 **I**nertial **M**easurement **U**nit (IMU) providing an accelerometer measuring linear acceleration in x,y and z direction and a gyroscope measuring rotation speed around the 3 axis x,y,z.
 In order to find out if we can access the sensor, we can look for the I2C address corresponding to the qmi8658 using a I2C scanner.
 
