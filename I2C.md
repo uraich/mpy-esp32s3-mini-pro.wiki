@@ -20,3 +20,4 @@ Here is a screen shot showing the results of i2sScan when running on the esp32s3
 
 <img width="559" height="350" alt="image" src="https://github.com/user-attachments/assets/b82c3b6f-764a-4c81-83c9-ee2ec7d07f80" />
 
+We will learn more about the qmi8658 in a dedicated Wiki page.
