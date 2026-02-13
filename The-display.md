@@ -5,6 +5,7 @@ WeMos also provides a test program (described below), which exercises all the pe
 
 <img width="629" height="282" alt="image" src="https://github.com/user-attachments/assets/62e41f57-fafd-49a0-a3ee-e0ff327d33ec" />
 
+
 In its [documentation of the esp32s3 mini pro board](https://www.wemos.cc/en/latest/s3/s3_mini_pro.html)  WeMos proposes [github.com/CsErik2001/Lolin-S3-Mini-Pro/tree/main](https://github.com/CsErik2001/Lolin-S3-Mini-Pro/tree/main) as examples on how to run the board and in fact there are 4 programs that make use of the display:
 * pixelsnake
 * tic-tac-toe
