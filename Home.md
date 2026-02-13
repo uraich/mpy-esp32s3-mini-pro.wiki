@@ -27,6 +27,5 @@ Looking for drivers for the esp32s3 mini pro peripherals we find:
 * qmi8658: the driver for the qmi8658 IMU. I could not find any documentation for this driver, but you can get the sources at
 [github.com/wemos/micropython-lib/tree/master/micropython/drivers/imu/qmi8658](https://github.com/wemos/micropython-lib/tree/master/micropython/drivers/imu/qmi8658)
 * plenty of fonts (vga1_xxx, vga2_xxx, italicc,romanc ...) **but no st7789 driver!**
-You can get the driver at [github.com/jetannenbaum/st7789py](https://github.com/jetannenbaum/st7789py)
-The same driver, without methods to plot circles, can be found at [github.com/CsErik2001/Lolin-S3-Mini-Pro/tree/main/pixelsnake](https://github.com/CsErik2001/Lolin-S3-Mini-Pro/tree/main/pixelsnake)
-* the `s2minipro` module contains the pin assignments for the different peripherals as well as a few helper functions. The sources can be found in the pixelsnake repository mentioned above.
+Well, after quite a bit of research, I found that it is the [gc9a01c driver](https://russhughes.github.io/gc9a01_mpy/index.html), which is part of the MicroPython image. There is also a module named `tft_config.py`, which configures the gc9a01 driver for the esp32s3 mini pro board. The driver sources are found [here](https://github.com/russhughes/gc9a01_mpy.git). The gc9a01 driver is written in C with a Python interface.
+More about the display and its drivers is found in the display section of this Wiki.
