@@ -12,3 +12,4 @@ In its [documentation of the esp32s3 mini pro board](https://www.wemos.cc/en/lat
 * weather
 
 Unfortunately these programs do __not__ use the built-in driver but provide a pure Python [st7789py driver](https://github.com/CsErik2001/Lolin-S3-Mini-Pro/blob/main/pixelsnake/st7789py.py). You can find the same driver with added methods for circle drawing [here](https://github.com/jetannenbaum/st7789py/tree/main).
+Also these programs use a `tft_config.py`module to configure the (st7789py) driver. Since the configuration file has the same name as the one installed in firmware incompatibility issues are pre-programmed: Without uploading the st7789py driver and the st7789py version of tft_config.py pixelsnake and tic-tac-toe will not work, but when these files are uploaded the WeMos demo will not work any longer.
