@@ -42,3 +42,7 @@ Once the driver is initialized we can use it for drawing.
     display.text(font_8x16,'Hello World!', 0, 0, gc9a01.color565(255, 255, 0), gc9a01.BLACK)
 ```
 draws _Hello World!_ onto the display, using the vga1_8x16 font. The position is 0,0 and the color is yellow, while the background color of the text is black. The esp32s3 mini pro display uses 565 color coding, meaning that a pixel is described by a 16 bit word, where 5 bits are used for red, 6 bits for green and another 5 bits for blue. Since the combination of red and green gives us yellow, the text is printed in yellow. The basic colors are already defined in the driver (see gc9a01.h) and we could also have written `gc9a01.YELLOW` instead.
+
+### hello.py
+This program also prints text (the string "Hello!") but uses a single bold font. It prints the text onto random positions and in random foreground and background colors. After 64 prints, a screen rotation by 90° is performed. This is done for a 4 possible rotations. The gc9a01 driver offers 8 possible rotations. For the remaining 4 rotations the text is mirrored.
+
