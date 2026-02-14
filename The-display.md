@@ -38,7 +38,7 @@ tft.fill(gc9a01.BLACK)
 ```
 First the driver and its configuration module are imported. Then we import the fonts to be used by the program. After that the driver is initialized. `tft.offset(2,1)` offsets pixel drawing by 2 pixels in x and 2 pixel in y. If you do not call this, you will see that the display is not entirely erased when filling it with black pixel values.
 Once the driver is initialized we can use it for drawing.
-``
+```
     display.text(font_8x16,'Hello World!', 0, 0, gc9a01.color565(255, 255, 0), gc9a01.BLACK)
 ```
-draws _Hello World!_ onto the display, using the vga1_8x16 font. The position is 0,0 and the color is yellow, while the background color of the text is black. The esp32s3 mini pro display uses 565 color coding, meaning that a pixel is described by a 16 bit word, where 5 bits are used for red, 6 bits for green and another 5 bits for blue. Since the combination of red and green gives us yellow, the text is printed in yellow. The basic colors are already defined in the driver
+draws _Hello World!_ onto the display, using the vga1_8x16 font. The position is 0,0 and the color is yellow, while the background color of the text is black. The esp32s3 mini pro display uses 565 color coding, meaning that a pixel is described by a 16 bit word, where 5 bits are used for red, 6 bits for green and another 5 bits for blue. Since the combination of red and green gives us yellow, the text is printed in yellow. The basic colors are already defined in the driver (see gc9a01.h) and we could have defined the font color with `gc9a01.YELLOW` instead.
