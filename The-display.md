@@ -13,4 +13,32 @@ In its [documentation of the esp32s3 mini pro board](https://www.wemos.cc/en/lat
 * weather
 
 Unfortunately these programs do __not__ use the built-in driver but provide a pure Python [st7789py driver](https://github.com/CsErik2001/Lolin-S3-Mini-Pro/blob/main/pixelsnake/st7789py.py). You can find the same driver with added methods for circle drawing [here](https://github.com/jetannenbaum/st7789py/tree/main).
-Also these programs use a `tft_config.py`module to configure the (st7789py) driver. Since the configuration file has the same name as the one installed in firmware incompatibility issues are pre-programmed: Without uploading the st7789py driver and the st7789py version of tft_config.py pixelsnake and tic-tac-toe will not work, but when these files are uploaded the WeMos demo will not work any longer. This conflict can easily be avoided by renaming `tft_config.py` for the st7789py driver to `st7789_config.py`  
+Also these programs use a `tft_config.py`module to configure the (st7789py) driver. Since the configuration file has the same name as the one installed in firmware incompatibility issues are pre-programmed: Without uploading the st7789py driver and the st7789py version of tft_config.py pixelsnake and tic-tac-toe will not work, but when these files are uploaded the WeMos demo will not work any longer. This conflict can easily be avoided by renaming `tft_config.py` for the st7789py driver to `st7789_config.py`
+  
+## Example programs for the ga9a01 driver
+As explained earlier, the gc9a01 driver is written in C and must be compiled into the MicroPython firmware, which has been done in the firmware image flashed onto the esp32s3 mini pro.
+In the [gc9a01 driver sources](https://github.com/russhughes/gc9a01_mpy) you will find a bunch of examples programs, which must be slightly adapted to fit the requirements of the esp32s3 mini pro. This has been done on the examples in this repository. Since the driver is already part of the system image, as are the necessary fonts and the `tftconfig.py` configuration program for the display on the esp32s3 mini pro, the example programs should run as they are. Simple load them into `thonny` and execute them.
+
+### hello_world.py 
+This program simply prints some text in different fonts and different colors. Start with this program as it is very easy to understand.
+```
+import gc9a01
+import tft_config
+from time import sleep
+import vga1_8x16 as font_8x16
+import vga1_8x8 as font_8x8
+import vga2_16x16 as font_16x16
+
+tft = tft_config.config()
+
+tft.init()
+tft.offset(2,1)  #offset for 0.85  GC9107 
+# clear the display
+tft.fill(gc9a01.BLACK)
+```
+First the driver and its configuration module are imported. Then we import the fonts to be used by the program. After that the driver is initialized. `tft.offset(2,1)` offsets pixel drawing by 2 pixels in x and 2 pixel in y. If you do not call this, you will see that the display is not entirely erased when filling it with black pixel values.
+Once the driver is initialized we can use it for drawing.
+``
+    display.text(font_8x16,'Hello World!', 0, 0, gc9a01.color565(255, 255, 0), gc9a01.BLACK)
+```
+draws _Hello World!_ onto the display, using the vga1_8x16 font. The position is 0,0 and the color is yellow, while the background color of the text is black. The esp32s3 mini pro display uses 565 color coding, meaning that a pixel is described by a 16 bit word, where 5 bits are used for red, 6 bits for green and another 5 bits for blue. Since the combination of red and green gives us yellow, the text is printed in yellow. The basic colors are already defined in the driver
