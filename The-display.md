@@ -46,3 +46,25 @@ draws _Hello World!_ onto the display, using the vga1_8x16 font. The position is
 ### hello.py
 This program also prints text (the string "Hello!") but uses a single bold font. It prints the text onto random positions and in random foreground and background colors. After 64 prints, a screen rotation by 90° is performed. This is done for a 4 possible rotations. The gc9a01 driver offers 8 possible rotations. For the remaining 4 rotations the text is mirrored.
 
+### bitmap.py
+Here four different pacman bitmaps are created and moved across the screen. The bitmaps are used to animate the pacmans.
+
+### lines.py
+As the name indicates, this program demonstrates line drawing
+
+### fonts.py
+Prints most of the ascii characters in fonts of different sizes
+
+### hershey.py
+Demonstrates the use of vector fonts for text drawing.
+
+### rotations.py
+As already mentioned in the description of the `hello.py` program, the gc9a01 driver provides 8 different rotations. This program demonstrates the use of all of them. 
+
+### pinball.py
+This is a little pinball game. In order to activate the flippers we need 2 switches. I use the left and the right push button on the esp32s3 mini pro. The corresponding definition is found in `tft_buttons.py`, which must be uploaded to flash before running this program. 
+
+## The st7789py driver
+While the gc9a01 driver is written in C and compiled into the MicroPython firmware, the st7789py driver is a pure Python driver. This means that it can be added to the system when uploading it to the MicroPython file system. Personally I prefer to put all additional MicroPython modules into the /lib folder from where they can be imported. In order to avoid conflict between the two display drivers I renamed `tft_config.py` for the st7789py driver to `st7789_config.py`.
+Prior to running the supplied example programs `st7789.py` and st7789_config.py` must by uploaded. My hardware description file `hw_esp32s3_mini_pro.py` is also needed. Please have a look at `setup.sh` in the base directory of this repository. This is a shell script, which automates the upload procedure. In order to make the script work, `ampy`(**a**dafruit **m**icro **py**thon) must be installed. You can also use `mpremote` or `rshell` to accomplish this task or you can manually upload via `thonny`.
+ 
