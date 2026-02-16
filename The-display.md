@@ -83,6 +83,5 @@ The examples using the st7789py driver have been ported from their ssd1351 (anot
 This is essentially the same program as `hello_world.py`for the gc9a01 driver. 
 
 ### graphicstest.py
-Demonstrates the use of most of the graphics primitives the st7789py driver provides
-
+Demonstrates the use of most of the graphics primitives the st7789py driver provides. Since the driver supplied by [the original st7789 driver](https://github.com/CsErik2001/Lolin-S3-Mini-Pro/tree/main) does not provide all the graphics primitives needed by this program, I extended the driver with the necessary functionality (drawing circles, ellipses, regular polygons, sprites ...). The extended driver is part of this repository.
 
