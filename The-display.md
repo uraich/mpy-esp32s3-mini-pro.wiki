@@ -107,5 +107,11 @@ Draws different geometrical shapes. Since the driver supplied by [the original s
 In order to make this program work, the images must first be uploaded to the esp32s3 mini pro. The images folder contains all the needed images and a shell script automating the upload. The images are given as raw pixel files where each pixel color is defined as a rgb565 coded
 color.
 
+It might be desirable to be able to have a look at the image files, but there are no utilities, which can directly show this format. I therefore wrote 2 utility programs:
+* showRawImage.py  : displays the raw images on the PC screen
+* raw2bmp.py: converts the raw images to bitmap file format (xxx.raw becomes xxx.bpm), which can be handled be the standard image viewers.
+I developed these programs with `jupyter notebook` and I left the notebooks in the repository because they contain a few explanations in the
+markup language. 
+
 ### demo_sprite.py
 Again the image (Python41x49.raw) must be uploaded before running this program. The shell script mentioned in demo_images.py includes the necessary file. In this program the MicroPython logo is moving across the screen and bounces off the display borders. 
