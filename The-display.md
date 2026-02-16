@@ -83,5 +83,29 @@ The examples using the st7789py driver have been ported from their ssd1351 (anot
 This is essentially the same program as `hello_world.py`for the gc9a01 driver. 
 
 ### graphicstest.py
-Demonstrates the use of most of the graphics primitives the st7789py driver provides. Since the driver supplied by [the original st7789 driver](https://github.com/CsErik2001/Lolin-S3-Mini-Pro/tree/main) does not provide all the graphics primitives needed by this program, I extended the driver with the necessary functionality (drawing circles, ellipses, regular polygons, sprites ...). The extended driver is part of this repository.
+Demonstrates the use of most of the graphics primitives the st7789py driver provides. 
 
+### demo_bouncing_boxes.py
+Shows a number of small, color filled rectangles bouncing across the screen.
+
+### demo_colored_squares.py
+The extended driver also includes a large number of named colors as class variables (you can easily find the names in the driver code). This program uses these color definitions to display a number of rectangles filled with these colors.
+
+### demo_color_palette.py
+Shows 64 circles filled with colors from the color palette, from red,yellow,green ... back to red.
+
+### demo_color_wheel.py
+This program is similar to demo_color_palette, showing all the colors of the color wheel in form of lines forming a circle.
+
+### demo_half_circle.py
+Draws half of a circle making use of pixel drawing only.
+
+### demo_shapes.py
+Draws different geometrical shapes. Since the driver supplied by [the original st7789 driver](https://github.com/CsErik2001/Lolin-S3-Mini-Pro/tree/main) does not provide all the graphics primitives needed by this program, I extended the driver with the necessary functionality (drawing circles, ellipses, regular polygons, sprites ...). The extended driver is part of this repository.
+
+### demo_images.py
+In order to make this program work, the images must first be uploaded to the esp32s3 mini pro. The images folder contains all the needed images and a shell script automating the upload. The images are given as raw pixel files where each pixel color is defined as a rgb565 coded
+color.
+
+### demo_sprite.py
+Again the image (Python41x49.raw) must be uploaded before running this program. The shell script mentioned in demo_images.py includes the necessary file. In this program the MicroPython logo is moving across the screen and bounces off the display borders. 
