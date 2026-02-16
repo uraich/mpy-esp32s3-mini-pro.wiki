@@ -64,6 +64,15 @@ As already mentioned in the description of the `hello.py` program, the gc9a01 dr
 ### pinball.py
 This is a little pinball game. In order to activate the flippers we need 2 switches. I use the left and the right push button on the esp32s3 mini pro. The corresponding definition is found in `tft_buttons.py`, which must be uploaded to flash before running this program. 
 
+### _s3_mini_pro_test
+This is a program supplied be WeMos, which is part of the installed MicroPython firmware. Tu run it simply import it: `ìmport _s3_mini_pro_test`. The program exercises all available peripherals:
+* the display
+* the switches
+* the rgb LED 
+* the **I**fra **R**ed (IR) LED
+* and the qmi8658c IMU.
+It provides 3 display pages. The first page is shown when staring the program. For this page the accelerometer and gyroscope data are read from the qmi8658 and printed on the screen (see photo above). At the same time the LED is blinking in different colors.
+I order to switch to the next page, press the right push button. This will start the IR test. You will need an IR receiver to test its functionality (I did not try this yet). Pressing the right button again will take you to the WiFi test, which prints the available WiFi networks in the neighborhood. To switch back to previous pages, press the left button. 
 ## The st7789py driver
 While the gc9a01 driver is written in C and compiled into the MicroPython firmware, the st7789py driver is a pure Python driver. This means that it can be added to the system when uploading it to the MicroPython file system. Personally I prefer to put all additional MicroPython modules into the /lib folder from where they can be imported. In order to avoid conflict between the two display drivers I renamed `tft_config.py` for the st7789py driver to `st7789_config.py`.
 Prior to running the supplied example programs `st7789.py` and `st7789_config.py` must by uploaded. My hardware description file `hw_esp32s3_mini_pro.py` is also needed. Please have a look at `setup.sh` in the base directory of this repository. This is a shell script, which automates the upload procedure. In order to make the script work, `ampy`(**a**dafruit **m**icro **py**thon) must be installed. You can also use `mpremote` or `rshell` to accomplish this task or you can manually upload via `thonny`.
