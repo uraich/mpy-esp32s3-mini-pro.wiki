@@ -8,7 +8,7 @@ USER_SWITCH_48    = const(48)
 ```
 ## Reading the switches
 The simplest way to read the switches is to define the corresponding GPIO pins as input with a pull-up resistor, and then read the switch state in polling mode (e.g. read them every 100 ms). The button states are printed. This is how `pb_state.py` works.
-A little more evolved is `pb_state_change.py` which reads the initial button states and keeps them. Again the switches are read in polling mode, every 100ms. However, in this program, only a state change is reported (the new button states are different from the previous ones).
+A little more evolved is `pb_state_change.py`, which reads the initial button states and keeps them. Again the switches are read in polling mode, every 100ms. However, in this program, only a state change is reported (the new button states are different from the previous ones).
 
 <img width="264" height="315" alt="image" src="https://github.com/user-attachments/assets/0388da0f-10bd-4cff-97c1-f8551ff28c2a" />
 
