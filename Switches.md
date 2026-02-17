@@ -18,5 +18,5 @@ In `switchesAndLED.py`, switch reading and LED control are combined. In this pro
 Pushing a button with this program, the corresponding color component is activated on the rgb LED. Left button: red, middle button: green, right button blue. Pressing several buttons is also allowed and produces mixed colors: yellow, magenta and cyan, or white if all buttons are pressed simultaneously.
 `switchesAndLED.py` is therefore a combination of `pb_state_change.py` and `ws2812_basic_colors.py`.
 
-## Reading the switches using interrups
-`pb_interrupt.py` demonstrates how the read the switches using interrupts. We look for high to low transitions of the switch signal to trigger an interrupt handler. The src parameter tells us, which of the 3 switches has caused the interrupt. In order to debounce the switches we start a one shot timer with a period of 20 ms. During this time any further transitions from high to low are neglected.  
+## Reading the switches using interrupts
+`pb_interrupt.py` demonstrates, how to read the switches using interrupts. We look for high-to-low transitions of the switch signal, to trigger an interrupt handler. The handler's src parameter tells us, which of the 3 switches has caused the interrupt. In order to debounce the switches, we start a one shot timer with a period of 20 ms. During this time any further transitions from high to low are neglected.  
