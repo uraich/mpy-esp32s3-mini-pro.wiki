@@ -24,4 +24,4 @@ and the z direction (up, down)
 we see the expected behavior. In the z-direction, the acceleration due to the movement is added to the gravitational acceleration.
 
 ## The gyroscope
-The gyroscope measures the rotational speed around the 
+The gyroscope measures the rotational speed around the 3 axis. When 
