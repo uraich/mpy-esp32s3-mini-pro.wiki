@@ -1,0 +1,27 @@
+# The QMI8658 IMU
+The QMO8658 contains an x,y,z accelerometer and a x,y,z gyroscope and is therefore an **I**nertial **M**easurement **U**nit with 6 **D**egrees **O**f **F**reedom: a 6 DOF IMU for short.
+The QMI8658 is mounted on the back side of the board. A simple driver for the IMU is distributed in the esp32s3 mini pro firmware. Unfortunately this driver supports only a very limited set of functions, which the chip provides.
+In the repository I include the driver source, which was directly copied from the [wemos repository](https://github.com/wemos/micropython-lib/blob/master/micropython/drivers/imu/qmi8658/qmi8658.py). All I did was to pass the Chinese comments through Google Translate.
+## Measuring linear acceleration
+The accelerometer in the QMI8658 measures linear acceleration, or, to be more precise, the force associated with acceleration in units of g. When laying the esp32s3 mini pro flat on a table and measuring the acceleration without moving the board, this is what we will see:
+
+ 
+<img width="773" height="332" alt="image" src="https://github.com/user-attachments/assets/379873f2-dd79-42e6-91fc-4c6b6904f6b5" />
+
+The blue and orange lines are the measured x and y acceleration values, which are essentially zero (as expected), while the green line, showing the z component of the acceleration vector shows a value of -1g. This corresponds to the gravitational acceleration.
+When moving the device in x direction (left right):
+
+<img width="773" height="332" alt="acc_x" src="https://github.com/user-attachments/assets/2d8ecf70-8265-4c94-a2e7-7d374d508282" />
+
+the y direction (foreward, backward)
+
+<img width="773" height="332" alt="acc_y" src="https://github.com/user-attachments/assets/9f7cc682-4bbd-42ae-bbab-a283a87b2e25" />
+
+and the z direction (up, down)
+
+<img width="773" height="332" alt="acc_z" src="https://github.com/user-attachments/assets/1176519b-9ca3-4874-90d4-34c79c1ead5e" />
+
+we see the expected behavior. In the z-direction, the acceleration due to the movement is added to the gravitational acceleration.
+
+## The gyroscope
+The gyroscope measures the rotational speed around the 
