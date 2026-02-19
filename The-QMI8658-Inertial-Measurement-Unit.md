@@ -30,3 +30,19 @@ The gyroscope measures the rotational speed around the 3 axis. Again we start of
 
 All three gyroscope values are close to zero. The differences we see are due to auto-scaling of the plotting.
 This can easily be seen, when rotating the device around the x axis:
+
+<img width="773" height="332" alt="image" src="https://github.com/user-attachments/assets/2e4130bb-62b4-4b40-ac31-c4bdd0d11951" />
+
+The unit here is **d**egrees **p**er **s**econd (dps).
+
+<img width="773" height="332" alt="image" src="https://github.com/user-attachments/assets/c0476719-519f-4596-b55c-c66317024df6" />
+
+Same for the rotation around the y and the z axis:
+
+<img width="773" height="332" alt="image" src="https://github.com/user-attachments/assets/dc2e5f82-76f7-434a-90f3-f32f4711fc02" />
+
+<img width="773" height="332" alt="image" src="https://github.com/user-attachments/assets/c645e69f-22fd-47f7-820b-a5a0090b3117" />
+
+It is not easy to produce rotations purely around a single axis, when you do this by hand. For this reason you also see an effect on the other axis.
+
+
