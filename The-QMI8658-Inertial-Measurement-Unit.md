@@ -5,7 +5,6 @@ In the repository I include the driver source, which was directly copied from th
 ## Measuring linear acceleration
 The accelerometer in the QMI8658 measures linear acceleration, or, to be more precise, the force associated with acceleration in units of g. When laying the esp32s3 mini pro flat on a table and measuring the acceleration without moving the board, this is what we will see:
 
- 
 <img width="773" height="332" alt="image" src="https://github.com/user-attachments/assets/379873f2-dd79-42e6-91fc-4c6b6904f6b5" />
 
 The blue and orange lines are the measured x and y acceleration values, which are essentially zero (as expected), while the green line, showing the z component of the acceleration vector shows a value of -1g. This corresponds to the gravitational acceleration.
@@ -37,9 +36,12 @@ The unit here is **d**egrees **p**er **s**econd (dps).
 
 <img width="773" height="332" alt="image" src="https://github.com/user-attachments/assets/c0476719-519f-4596-b55c-c66317024df6" />
 
-Same for the rotation around the y and the z axis:
+Same for the rotation around the y axis:
 
 <img width="773" height="332" alt="image" src="https://github.com/user-attachments/assets/dc2e5f82-76f7-434a-90f3-f32f4711fc02" />
+
+and the z axis.
+
 
 <img width="773" height="332" alt="image" src="https://github.com/user-attachments/assets/c645e69f-22fd-47f7-820b-a5a0090b3117" />
 
