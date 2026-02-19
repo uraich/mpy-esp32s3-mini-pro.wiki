@@ -24,4 +24,9 @@ and the z direction (up, down)
 we see the expected behavior. In the z-direction, the acceleration due to the movement is added to the gravitational acceleration.
 
 ## The gyroscope
-The gyroscope measures the rotational speed around the 3 axis. When 
+The gyroscope measures the rotational speed around the 3 axis. Again we start off having the board laying on the table:
+
+<img width="773" height="332" alt="image" src="https://github.com/user-attachments/assets/d2d0f7fb-51c4-47db-97c3-6397aebd1a64" />
+
+All three gyroscope values are close to zero. The differences we see are due to auto-scaling of the plotting.
+This can easily be seen, when rotating the device around the x axis:
