@@ -47,4 +47,9 @@ and the z axis.
 
 It is not easy to produce rotations purely around a single axis, when you do this by hand. For this reason you also see an effect on the other axis.
 
-
+## Data sheets
+There are several versions of QMI8658 data sheets around:
+* [rev 9](https://qstcorp.com/upload/pdf/202202/QMI8658C%20datasheet%20re)
+* [rev A](https://www.qstcorp.com/upload/pdf/202301/13-52-25%20QMI8658A%20Datasheet%20Rev%20A.pdf)
+* [rev D](https://www.qstcorp.com/upload/pdf/202512/13-52-25%20QMI8658A%20Datasheet%20Rev%20D.pdf)
+The first of them mentions the Sensor Fusion vector DSP co-processor and I tried to make use of it. Unfortunately, I failed. It turns out that in my revision 0x7b chip the registers are available but the co-processor is absent or does not work. 
