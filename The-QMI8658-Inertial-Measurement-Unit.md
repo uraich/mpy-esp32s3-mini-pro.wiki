@@ -60,7 +60,7 @@ The first of them mentions the Sensor Fusion vector DSP co-processor. While the 
 The qmi8658 driver supplied in the MicroPython firmware image only uses a very limited number of the facilities provided by the QMI8658 chip. For this reasons and for the sake of better understanding the QMI8658, I decided to write my own driver (qmi8658-uli). It consists of 3 parts:
 * `QMI8658_const.py`: providing the addresses of all QMI8658 registers.
 * `QMI8658_i2c.py`: treating the I2C bus
-* *QMI8658.py`: containing most of the access functions. All these files must be uploaded to the esp32s3 but only the QMI8658 class, provided by `QMI8658.py` must be imported.
+* `QMI8658.py`: containing most of the access functions. All these files must be uploaded to the esp32s3 but only the QMI8658 class, provided by `QMI8658.py` must be imported.
 There are also a number of example programs, showing, how to use the driver.
 * `qmi8658_test.py`: reads the accelerometer or the gyroscope (a small change in the code, which is indicated in comments)
 * `qmi8658_test_fifo.py`: does the same thing as `qmi8658_test.py` but enables the FIFO and reads the measurement results from the FIFO.
