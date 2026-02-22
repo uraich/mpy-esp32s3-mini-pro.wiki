@@ -51,9 +51,9 @@ It is not easy to produce rotations purely around a single axis, when you do thi
 There are several versions of QMI8658 data sheets around:
 * [rev 0.9](https://qstcorp.com/upload/pdf/202202/QMI8658C%20datasheet%20rev%200.9.pdf)
 * [rev A](https://www.qstcorp.com/upload/pdf/202301/13-52-25%20QMI8658A%20Datasheet%20Rev%20A.pdf)
-* [rev D](https://www.qstcorp.com/upload/pdf/202512/13-52-25%20QMI8658A%20Datasheet%20Rev%20D.pdf)
+seem to be the most recent ones.
 
-The first two of them mention the Sensor Fusion vector DSP co-processor. While the rev 0.9 data sheet describes how to set up reading quaterion and velocity increment registers, rev A only mentions the co-processor, but gives no information on how to set it up. Rev D does not mention it at all. I tried to follow the description in the rev. 0.9 document, but unfortunately, I failed. It turns out that in my revision 0x7b chip, the registers are available but the co-processor is absent or does not work. At least this is what ChatGPT tells me.
+The first of them mention the Sensor Fusion vector DSP co-processor. While the rev 0.9 data sheet describes how to set up reading quaterion and velocity increment registers, rev A only mentions the co-processor, but gives no information on how to set it up. I tried to follow the description in the rev. 0.9 document, but unfortunately, I failed. It turns out that in my revision 0x7b chip, the registers are available but the co-processor is absent or does not work. At least this is what ChatGPT tells me.
 
 ## A new driver
 The qmi8658 driver supplied in the MicroPython firmware image only uses a very limited number of the facilities provided by the QMI8658 chip. For this reasons and for the sake of better understanding the QMI8658, I decided to write my own driver (qmi8658-uli). It consists of 3 parts:
