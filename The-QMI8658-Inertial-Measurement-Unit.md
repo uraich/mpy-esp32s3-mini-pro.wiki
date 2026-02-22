@@ -51,6 +51,7 @@ It is not easy to produce rotations purely around a single axis, when you do thi
 There are several versions of QMI8658 data sheets around:
 * [rev 0.9](https://qstcorp.com/upload/pdf/202202/QMI8658C%20datasheet%20rev%200.9.pdf)
 * [rev A](https://www.qstcorp.com/upload/pdf/202301/13-52-25%20QMI8658A%20Datasheet%20Rev%20A.pdf)
+
 seem to be the most recent ones.
 
 The first of them mention the Sensor Fusion vector DSP co-processor. While the rev 0.9 data sheet describes how to set up reading quaterion and velocity increment registers, rev A only mentions the co-processor, but gives no information on how to set it up. I tried to follow the description in the rev. 0.9 document, but unfortunately, I failed. It turns out that in my revision 0x7b chip, the registers are available but the co-processor is absent or does not work. At least this is what ChatGPT tells me.
