@@ -61,6 +61,9 @@ The qmi8658 driver supplied in the MicroPython firmware image only uses a very l
 * `QMI8658_const.py`: providing the addresses of all QMI8658 registers.
 * `QMI8658_i2c.py`: treating the I2C bus
 * `QMI8658.py`: containing most of the access functions. All these files must be uploaded to the esp32s3 but only the QMI8658 class, provided by `QMI8658.py` must be imported.
+
+## Example programs
+
 There are also a number of example programs, showing, how to use the driver.
 * `qmi8658_test.py`: reads the accelerometer or the gyroscope (a small change in the code, which is indicated in comments)
 * `qmi8658_test_fifo.py`: does the same thing as `qmi8658_test.py` but enables the FIFO and reads the measurement results from the FIFO.
