@@ -70,4 +70,8 @@ There are also a number of example programs, showing, how to use the driver.
 * `qmi8658_temp.py`: Reads the chip's internal temperature
 * `qmi8658_odr_test.py`: Changes the output data rate (ODR) and prints the number of samples read within 10 s.
 * `qmi8658_selftest.py`: Runs the selftests. The accelerometer selftest works fine, but the gyroscope selftest fails. I follow the instructions in the data sheet point for point, but the command in never executed.
+* `qmi8658_filter.py`: Here we take accelerometer data first without a low pass filter and we write the result data onto a file. Then the low pass filter is switched on and the measurement is repeated. The result files are transferred to the PC and plotted there. You can clearly see the effect of the filter taking out the high frequencies.
+ 
+<img width="623" height="465" alt="image" src="https://github.com/user-attachments/assets/0a1aee8c-9c49-4507-95a5-dff71e509b37" />
+
 * `qmi8658_angle.py`: The inclination of the board can be measured through accelerometer measurements, making use of the change in the gravitational components, seen by the different accelerometer axis (subject to  noise induced by vibration). It can also be measured with the gyroscope, which measures the rotational speed around the x,y,z axis, through integration (subject to long term drift). This example uses both methods and compares the results.  
