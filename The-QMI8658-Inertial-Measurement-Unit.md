@@ -12,16 +12,6 @@ When moving the device in x direction (left right):
 
 <img width="773" height="332" alt="acc_x" src="https://github.com/user-attachments/assets/2d8ecf70-8265-4c94-a2e7-7d374d508282" />
 
-## A new driver
-The qmi8658 driver provided in the MicroPython firmware only uses a very limited number of features that the IMU provides. In order to better understand the chip, I decided to write my own driver: _qmi8658-uli_.
-There are a number of example programs demonstrating the use of this driver. 
-* `qmi8658_test.py`: reads the accelerometer or the gyroscope data and prints them. You can plot the results with the thonny plotter. This program also demonstrates how to use the calibration procedure provided by the chip.
-* `qmi8658_test_fifo.py`: works like `qmi8658_test.py`, but the FIFO is enabled and the data are read from the FIFO. 
-* `qmi_temp.py`: reads and prints the chip's internal temperature
-* `qmi8658_selftest.py`: runs the self tests. The accelerometer self test works as described in the data sheet, but the gyroscope test does not. I follow the procedure described in the data sheet but the self test fails even though the gyroscope works fine.
-* `qmi8658_odr_test.py. Changes the output data rate and observes the number of samples read within 10 s
-* `qmi8658_angle.py`: measure the inclination of the board with respect to the x-axis (rotation around the x-axis). It does this using the accelerometer, making use of the change in the gravitational component, when the board is titled, and it uses the gyroscope, integrating its values. The gyroscope measures the rotational speed and integration results in an angle.
-
 the y direction (foreward, backward)
 
 <img width="773" height="332" alt="acc_y" src="https://github.com/user-attachments/assets/9f7cc682-4bbd-42ae-bbab-a283a87b2e25" />
@@ -38,7 +28,7 @@ The gyroscope measures the rotational speed around the 3 axis. Again we start of
 <img width="773" height="332" alt="image" src="https://github.com/user-attachments/assets/d2d0f7fb-51c4-47db-97c3-6397aebd1a64" />
 
 All three gyroscope values are close to zero. The differences we see are due to auto-scaling of the plotting.
-This can easily be seen, when rotating the device around the x axis:
+This can easily be seen, when rotating the device around the x axis (observe that the values are a factor of 500 bigger! :
 
 <img width="773" height="332" alt="image" src="https://github.com/user-attachments/assets/2e4130bb-62b4-4b40-ac31-c4bdd0d11951" />
 
