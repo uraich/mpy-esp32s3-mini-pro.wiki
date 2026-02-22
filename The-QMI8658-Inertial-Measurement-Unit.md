@@ -71,3 +71,9 @@ The qmi8658 driver supplied in the MicroPython firmware image only uses a very l
 * `QMI8658_i2c.py`: treating the I2C bus
 * *QMI8658.py`: containing most of the access functions. All these files must be uploaded to the esp32s3 but only the QMI8658 class, provided by `QMI8658.py` must be imported.
 There are also a number of example programs, showing, how to use the driver.
+* `qmi8658_test.py`: reads the accelerometer or the gyroscope (a small change in the code, which is indicated in comments)
+* `qmi8658_test_fifo.py`: does the same thing as `qmi8658_test.py` but enables the FIFO and reads the measurement results from the FIFO.
+* `qmi8658_temp.py`: Reads the chip's internal temperature
+* `qmi8658_odr_test.py`: Changes the output data rate (ODR) and prints the number of samples read within 10 s.
+* `qmi8658_selftest.py`: Runs the selftests. The accelerometer selftest works fine, but the gyroscope selftest fails. I follow the instructions in the data sheet point for point but the command in never executed.
+* `qmi8658_angle.py`: The inclination of the board can be measured through accelerometer measurements, making use of the change in the gravitaional components seen of the different accelerometer axis (subject to  noise induced my vibration). It can also be measured with the gyroscope, which measures the rotational speed around the x,y,z axis through integration (subject to long term drift). This example uses both methods and compares the result.  
