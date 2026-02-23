@@ -71,6 +71,7 @@ There are also a number of example programs, showing, how to use the driver.
 * `qmi8658_odr_test.py`: Changes the output data rate (ODR) and prints the number of samples read within 10 s.
 * `qmi8658_selftest.py`: Runs the selftests. The accelerometer selftest works fine, but the gyroscope selftest fails. I follow the instructions in the data sheet point for point, but the command in never executed. Despite of this failing test, the gyroscope works fine!
 * `qmi8658_filter.py`: Here we take accelerometer data first without a low pass filter and we write the result data onto a file. Then the low pass filter is switched on and the measurement is repeated. The result files are transferred to the PC and plotted there. You can clearly see the effect of the filter taking out the high frequencies.
+* `qmi8658_motion_detect.py`: Demonstrates the use of the motion co-processor to detect motion / no motion. This program is interrupt driven. The [schematic diagram ](https://www.wemos.cc/en/latest/_static/files/sch_s3_mini_pro_v1.0.0.pdf) shows that the interrupt pin INT2 on the qmi8658 is connected to GPIO 21.
  
 <img width="623" height="465" alt="image" src="https://github.com/user-attachments/assets/0a1aee8c-9c49-4507-95a5-dff71e509b37" />
 
